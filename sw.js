@@ -1,5 +1,5 @@
 /* Offline support for the APEX card. */
-const VERSION = "apex-v9";
+const VERSION = "apex-v10";
 const CACHE = `card-${VERSION}`;
 const CORE = [
   "./",
