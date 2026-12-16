@@ -372,3 +372,18 @@ body.has-install-bar .card{padding-bottom:80px}
 @media (prefers-reduced-motion:reduce){
   .bg .blob,.tile::before,.btn::before,.soc::before,.block::before{animation:none!important}
 }
+
+/* white share button + logo on white */
+.btn-white{
+  background:#fff;color:#0a0a0a;border-color:#fff;
+  box-shadow:0 16px 38px -18px rgba(255,255,255,.5),inset 0 1px 0 rgba(255,255,255,.95);
+}
+.btn-white .tile-ic{color:#0a0a0a}
+.btn-white::before,.btn-white::after{display:none}
+@media (hover:hover){.btn-white:hover{background:#f1f1f1;border-color:#f1f1f1;color:#0a0a0a}}
+.avatar{
+  background:#fff;
+  border-color:#fff;
+  padding:10px 8px;
+  box-shadow:0 22px 44px -24px #000,0 0 44px -12px rgba(255,255,255,.35);
+}
