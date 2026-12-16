@@ -1,0 +1,40 @@
+{
+  "name": "APEX INT.",
+  "nameEn": "APEX INT.",
+  "title": "",
+  "tagline": "برای ارتباط، یک لمس کافی است.",
+  "avatar": "assets/logo.png",
+  "phone": "+989363141024",
+  "phoneDisplay": "۰۹۳۶ ۳۱۴ ۱۰۲۴",
+  "whatsapp": "+989363141024",
+  "location": "مجتمع خلیج فارس",
+  "mapUrl": "",
+  "discountUrl": "https://t.me/sadravpbot",
+  "services": [
+    "کارت ویزیت NFC",
+    "ساخت تبلیغات دیجیتال",
+    "ساخت سایت",
+    "خرید اکانت‌های هوش مصنوعی",
+    "ویزاکارت و غیره"
+  ],
+  "socials": [
+    {
+      "type": "instagram",
+      "label": "اینستاگرام",
+      "url": "https://instagram.com/apexint.shz"
+    },
+    {
+      "type": "telegram",
+      "label": "تلگرام",
+      "url": "https://t.me/apexintshz"
+    },
+    {
+      "type": "website",
+      "label": "وب‌سایت",
+      "url": "https://github.com/poyanshz/APEX-INT"
+    }
+  ],
+  "siteUrl": "https://poyanshz.github.io/APEX-INT/",
+  "footerNote": "برای سفارش و همکاری، از راه‌های بالا پیام دهید.",
+  "iconBackground": "#050505"
+}
